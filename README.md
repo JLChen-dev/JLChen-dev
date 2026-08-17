@@ -4,7 +4,7 @@
 
 - 🔭 I'm currently working on **GIS_MultiAgent**
 
-- 🌱 I'm currently learning **Python,Java**
+- 🌱 I'm currently learning **Harness**
 
 - 📫 How to reach me **1446388455@qq.com**
 
