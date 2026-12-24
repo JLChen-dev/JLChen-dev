@@ -60,22 +60,6 @@
 
 ---
 
-### ✨ Daily AI Mood · 写码贴贴日常（点击展开）
-
-<details>
-<summary>🧡💙 当你让 Claude 和 DeepSeek 一起优化代码时...</summary>
-<br />
-<div align="center">
-  <img src="./assets/x-claude-deepseek/x05_optimize_code_tloffice.jpg" width="44%" alt="你俩一起优化一下代码 (art by @t_l_office)" />
-  &nbsp;&nbsp;
-  <img src="./assets/x-claude-deepseek/x06_read_poem_tloffice.jpg" width="44%" alt="等程序跑完，先给你念首诗 (art by @t_l_office)" />
-  <br />
-  <sub>Illustrations by <a href="https://x.com/slime2078">@slime2078</a> &amp; <a href="https://x.com/t_l_office">@t_l_office</a></sub>
-</div>
-</details>
-
----
-
 ### 📡 Connect · 联系我
 
 <div align="left">
