@@ -73,11 +73,11 @@
 
 ---
 
-<!-- Animated Contribution Snake (auto-updated daily via GitHub Actions: .github/workflows/snake.yml) -->
+<!-- 3D Isometric Contribution Skyline (auto-updated daily via GitHub Actions: .github/workflows/profile-3d.yml) -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JLChen-dev/JLChen-dev/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JLChen-dev/JLChen-dev/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/JLChen-dev/JLChen-dev/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D Contribution Skyline" src="./profile-3d-contrib/profile-night-view.svg" width="100%" />
   </picture>
 </div>
